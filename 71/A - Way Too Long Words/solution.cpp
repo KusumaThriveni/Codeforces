@@ -1,20 +1,20 @@
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
-int main(){
-   int n;
-   cin >> n;
-   for(int i=0;i<n;i++){
-       string s;
-       cin >> s;
-       int a;
-       if(s.size()>10)
-       {
-           a=s.length();
-           cout << s[0]<< a-2<<s[a-1]<<"
+ 
+int main() {
+    int N;
+    cin>>N;
+    for(int i=1;i<=N;i++){
+        string s;
+        cin>>s;
+        int l=s.size();
+        if(l>10){
+            cout<<s[0]<<l-2<<s[l-1]<<"
 ";
-       }
-       else
-       cout << s << "
+        }
+        else{
+            cout<<s<<"
 ";
-   }
+        }
+    }
 }
